@@ -1,5 +1,5 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
-  <Import Project="../Version"/>
+  <Import Project="../Version" />
   <PropertyGroup>
     <FileVersion>$(Version).0</FileVersion>
     <AssemblyVersion>$(Version).0</AssemblyVersion>
@@ -20,9 +20,10 @@
   
   <ItemGroup>
 	  <None Include="../README.md" Pack="true" PackagePath="/" />
-    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.10" Condition="'$(TargetFramework)' == 'net8.0'" />
-    <PackageReference Include="System.Formats.Asn1" Version="10.0.10" Condition="'$(TargetFramework)' == 'net8.0'" />
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.10" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" Condition="'$(TargetFramework)' == 'net8.0'" />
+    <PackageReference Include="System.Formats.Asn1" Version="10.0.16" Condition="'$(TargetFramework)' == 'net8.0'" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.16" Condition="'$(TargetFramework)' == 'net8.0'"/>
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.1" Condition="'$(TargetFramework)' != 'net8.0'"/>
   </ItemGroup>
 
 </Project>
